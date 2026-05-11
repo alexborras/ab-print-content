@@ -1,0 +1,56 @@
+# Sistema operativo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDEs y editores
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+.buildpath
+*.swp
+*.swo
+*~
+
+# Logs y archivos temporales
+*.log
+*.tmp
+*.bak
+*.cache
+error_log
+
+# Composer (por si en el futuro se añade)
+/vendor/
+composer.lock
+
+# Node (por si en el futuro se añade un build)
+/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# WordPress específico (si alguien clona dentro de una instalación)
+wp-config.php
+/wp-content/uploads/
+/wp-content/cache/
+/wp-content/backups/
+
+# Archivos de empaquetado
+*.zip
+*.tar.gz
+/dist/
+/build/
